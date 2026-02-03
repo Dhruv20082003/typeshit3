@@ -1,9 +1,6 @@
 
 # TypeS#it Dating App
 
-<div align="center">
-**Modern • Secure • Real-time**
-</div>
 
 ---
 
